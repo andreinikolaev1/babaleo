@@ -1,0 +1,11 @@
+# 1. Внеси изменения в файл main.py
+echo "print('Hello again! This is my second commit.')" > main.py
+
+# 2. Добавь изменения в индекс
+git add main.py
+
+# 3. Создай коммит с сообщением
+git commit -m "Update main.py: add greeting message"
+
+# 4. Отправь изменения на GitHub
+git push origin main
